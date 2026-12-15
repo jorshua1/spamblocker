@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Zero INTERNET permission by design: 100% offline call screening -->
+    <uses-permission android:name="android.permission.READ_CONTACTS" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.ANSWER_PHONE_CALLS" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+
+    <application
+        android:name=".SpamBlockerApp"
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SpamBlocker">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <service
+            android:name=".SpamCallScreeningService"
+            android:permission="android.permission.BIND_SCREENING_SERVICE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.telecom.CallScreeningService" />
+            </intent-filter>
+        </service>
+
+        <receiver
+            android:name=".ConfigReceiver"
+            android:permission="android.permission.DUMP"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.example.spamblocker.UPDATE_PREFIXES" />
+                <action android:name="com.example.spamblocker.ADD_TRUNK" />
+                <action android:name="com.example.spamblocker.REMOVE_TRUNK" />
+                <action android:name="com.example.spamblocker.SET_NOTIFY" />
+                <action android:name="com.example.spamblocker.TEST_NOTIFY" />
+                <action android:name="com.example.spamblocker.UPDATE_BLACKLIST" />
+                <action android:name="com.example.spamblocker.ADD_BLACKLIST" />
+                <action android:name="com.example.spamblocker.REMOVE_BLACKLIST" />
+                <action android:name="com.example.spamblocker.ADD_WHITELIST" />
+                <action android:name="com.example.spamblocker.REMOVE_WHITELIST" />
+                <action android:name="com.example.spamblocker.UPDATE_WHITELIST" />
+                <action android:name="com.example.spamblocker.DELETE_HISTORY" />
+                <action android:name="com.example.spamblocker.SET_BLOCK_NON_CONTACTS" />
+                <action android:name="com.example.spamblocker.SET_BLOCK_PRIVATE" />
+                <action android:name="com.example.spamblocker.SET_PREFIX_BLOCKING" />
+                <action android:name="com.example.spamblocker.SET_BLOCK_LANDLINES" />
+                <action android:name="com.example.spamblocker.SET_BLOCK_MODE" />
+                <action android:name="com.example.spamblocker.SET_HANGUP_DELAY" />
+                <action android:name="com.example.spamblocker.SET_PAUSE" />
+                <action android:name="com.example.spamblocker.SET_REPEAT_CALLER" />
+                <action android:name="com.example.spamblocker.SET_SCHEDULE" />
+                <action android:name="com.example.spamblocker.SET_BLOCK_STIR" />
+                <action android:name="com.example.spamblocker.SET_BLOCK_ANOMALOUS" />
+                <action android:name="com.example.spamblocker.EXPORT_CONFIG" />
+            </intent-filter>
+        </receiver>
+
+        <receiver
+            android:name=".NotificationActionReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.example.spamblocker.ACTION_ALLOW_NUMBER" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

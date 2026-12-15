@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SpamBlocker</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Inicio</string>
+    <string name="nav_history">Historial</string>
+    <string name="nav_settings">Ajustes</string>
+
+    <!-- Common -->
+    <string name="caller_private">Número privado</string>
+    <string name="caller_unknown">Desconocido</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_undo">Deshacer</string>
+    <string name="action_add">Agregar</string>
+    <string name="action_close">Cerrar</string>
+    <string name="action_restore_default">Restaurar predeterminados</string>
+    <string name="action_allow_always">Permitir siempre</string>
+    <string name="action_block_always">Bloquear siempre</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Bloqueos de spam</string>
+    <string name="notif_channel_desc">Avisos cuando se bloquea una llamada no deseada</string>
+    <string name="notif_blocked_title">Llamada bloqueada</string>
+    <string name="notif_summary_text">Llamadas spam bloqueadas</string>
+    <string name="notif_test_text">Notificación de prueba de SpamBlocker</string>
+
+    <!-- Home tab -->
+    <string name="home_title">Protección</string>
+    <string name="hero_active_title">Protección activa</string>
+    <string name="hero_active_subtitle">Tus contactos siempre entran. Hoy se bloquearon %1$d llamadas.</string>
+    <string name="hero_paused_title">Protección en pausa</string>
+    <string name="hero_paused_subtitle">Quedan aprox. %1$d min. Solo la lista negra sigue bloqueando.</string>
+    <string name="hero_alert_role_title">Falta activar la protección</string>
+    <string name="hero_alert_role_subtitle">Elige SpamBlocker como identificador y filtro de spam para bloquear llamadas.</string>
+    <string name="hero_alert_role_cta">Activar protección ahora</string>
+    <string name="hero_alert_contacts_title">Falta permiso de Contactos</string>
+    <string name="hero_alert_contacts_subtitle">Es necesario para no bloquear nunca a tu familia ni a tus contactos.</string>
+    <string name="hero_alert_contacts_cta">Conceder permiso de Contactos</string>
+    <string name="hero_alert_battery_title">Optimización de batería activa</string>
+    <string name="hero_alert_battery_subtitle">El sistema podría pausar el filtro. Exime la app para protección continua.</string>
+    <string name="hero_alert_battery_cta">Permitir sin restricciones</string>
+    <string name="hero_alert_phone_title">Faltan permisos de teléfono</string>
+    <string name="hero_alert_phone_subtitle">El modo «Contestar y colgar» necesita permiso de teléfono para funcionar.</string>
+    <string name="hero_alert_phone_cta">Conceder permisos de teléfono</string>
+
+    <string name="pause_card_title">¿Esperas una llamada?</string>
+    <string name="pause_card_subtitle">Deja entrar llamadas de desconocidos por un rato (médico, domicilio o banco).</string>
+    <string name="pause_15m">15 min</string>
+    <string name="pause_30m">30 min</string>
+    <string name="pause_60m">1 hora</string>
+    <string name="pause_resume">Reactivar protección ahora</string>
+
+    <string name="summary_title">Llamadas bloqueadas</string>
+    <string name="metric_today">Hoy</string>
+    <string name="metric_week">7 días</string>
+    <string name="metric_month">Este mes</string>
+    <string name="privacy_badge">100% sin internet · Tus contactos nunca salen de este teléfono</string>
+
+    <!-- History tab -->
+    <string name="history_title">Historial</string>
+    <string name="history_tab_blocked">Bloqueadas</string>
+    <string name="history_tab_allowed">Permitidas</string>
+    <string name="history_clear">Borrar historial</string>
+    <string name="history_clear_confirm_title">¿Borrar todo el historial?</string>
+    <string name="history_clear_confirm_msg">Se eliminarán los registros de llamadas bloqueadas y permitidas. Tus listas y reglas no cambiarán.</string>
+    <string name="history_empty_blocked">No hay llamadas bloqueadas todavía.</string>
+    <string name="history_empty_allowed">No hay llamadas permitidas registradas todavía.</string>
+    <string name="history_top_prefix">Prefijo más frecuente: %1$s</string>
+    <string name="history_top_number">Número más insistente: %1$s</string>
+    <string name="history_repeated">Repetido ×%1$d</string>
+    <string name="sheet_call_title">¿Qué deseas hacer con este número?</string>
+    <string name="sheet_block_trunk">Bloquear toda la serie %1$s*</string>
+
+    <!-- Settings tab -->
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_daily_title">Protección diaria</string>
+    <string name="setting_private_title">Bloquear números privados u ocultos</string>
+    <string name="setting_private_desc">Rechaza llamadas que ocultan su identificador.</string>
+    <string name="setting_non_contacts_title">Solo permitir mis contactos</string>
+    <string name="setting_non_contacts_desc">Bloquea cualquier número que no esté guardado en tu agenda.</string>
+    <string name="setting_repeat_title">Permitir si llaman 2 veces seguidas</string>
+    <string name="setting_repeat_desc">Si un desconocido vuelve a llamar en menos de 3 minutos, entra la llamada.</string>
+    <string name="setting_notify_title">Avisarme cuando se bloquee una llamada</string>
+    <string name="setting_notify_desc">Muestra una notificación discreta con opción de permitir ese número.</string>
+
+    <string name="settings_lists_title">Mis listas</string>
+    <string name="list_whitelist_title">Números permitidos</string>
+    <string name="list_whitelist_subtitle">Lista blanca · %1$d guardados</string>
+    <string name="list_blacklist_title">Números bloqueados</string>
+    <string name="list_blacklist_subtitle">Lista negra · %1$d guardados</string>
+    <string name="list_trunks_title">Series bloqueadas</string>
+    <string name="list_trunks_subtitle">Sub-prefijos (ej. 310569*) · %1$d guardadas</string>
+    <string name="list_hint_number">Escribe el número de teléfono</string>
+    <string name="list_hint_trunk">Escribe el prefijo (mín. 3 dígitos)</string>
+    <string name="list_empty">Aún no hay elementos en esta lista.</string>
+
+    <string name="settings_advanced_title">Configuración avanzada</string>
+    <string name="settings_advanced_subtitle">Modo de bloqueo, prefijos, horario y respaldo</string>
+
+    <string name="mode_title">Cómo bloquear llamadas</string>
+    <string name="mode_reject">Rechazar directamente (recomendado)</string>
+    <string name="mode_answer_hangup">Contestar y colgar al instante (evita buzón de voz)</string>
+    <string name="mode_silence">Solo silenciar (sin cortar)</string>
+
+    <string name="setting_mobile_prefixes_title">Prefijos móviles de Colombia (300–351)</string>
+    <string name="setting_mobile_prefixes_desc">Bloquea números celulares desconocidos de los prefijos configurados.</string>
+    <string name="btn_edit_mobile_prefixes">Editar prefijos móviles</string>
+    <string name="dialog_mobile_prefixes_title">Prefijos móviles (separados por coma)</string>
+
+    <string name="setting_landlines_title">Prefijos fijos de Colombia (601–608)</string>
+    <string name="setting_landlines_desc">Bloquea llamadas de teléfonos fijos desconocidos.</string>
+
+    <string name="setting_stir_title">Bloquear números falsificados</string>
+    <string name="setting_stir_desc">Detectado por el operador (STIR/SHAKEN fallido). Activo 24/7.</string>
+
+    <string name="setting_anomalous_title">Bloquear internacionales y longitud inusual</string>
+    <string name="setting_anomalous_desc">Rechaza números extranjeros o de más de 10 dígitos tras normalizar.</string>
+
+    <string name="setting_schedule_title">Horario automático</string>
+    <string name="setting_schedule_desc">Aplica filtros generales solo en tu horario. Lista negra, series y falsificados siguen 24/7.</string>
+    <string name="schedule_range_active">Horario activo: %1$02d:00 – %2$02d:00</string>
+    <string name="schedule_range_inactive">Horario configurado: %1$02d:00 – %2$02d:00 (24/7 activo)</string>
+    <string name="btn_schedule_start">Hora inicio (%1$02d:00)</string>
+    <string name="btn_schedule_end">Hora fin (%1$02d:00)</string>
+    <string name="picker_start_title">Hora de inicio del filtro</string>
+    <string name="picker_end_title">Hora de fin del filtro</string>
+
+    <string name="backup_title">Copia de seguridad (JSON)</string>
+    <string name="btn_export_backup">Exportar respaldo</string>
+    <string name="btn_import_backup">Restaurar respaldo</string>
+    <string name="system_permissions_title">Permisos y batería</string>
+    <string name="btn_check_role">Revisar rol de llamadas</string>
+    <string name="btn_check_permissions">Revisar permisos</string>
+    <string name="btn_check_battery">Revisar batería</string>
+
+    <!-- Feedback toasts / snackbars -->
+    <string name="toast_pause_on">Protección pausada por %1$d min</string>
+    <string name="toast_pause_off">Protección reactivada</string>
+    <string name="toast_allowed_always">Permitido siempre: %1$s</string>
+    <string name="toast_blocked_always">Bloqueado siempre: %1$s</string>
+    <string name="toast_trunk_blocked">Serie bloqueada: %1$s*</string>
+    <string name="toast_invalid_number">Ingresa un número válido</string>
+    <string name="toast_invalid_trunk">Ingresa al menos 3 dígitos (ej. 310569)</string>
+    <string name="toast_removed">Eliminado: %1$s</string>
+    <string name="toast_history_cleared">Historial borrado</string>
+    <string name="toast_prefixes_saved">Prefijos actualizados</string>
+    <string name="toast_prefixes_restored">Prefijos restaurados</string>
+    <string name="toast_export_ok">Respaldo exportado correctamente</string>
+    <string name="toast_export_err">No se pudo exportar: %1$s</string>
+    <string name="toast_import_ok">Respaldo restaurado correctamente</string>
+    <string name="toast_import_err">No se pudo restaurar: %1$s</string>
+    <string name="toast_role_ok">Protección de llamadas activada</string>
+    <string name="toast_perms_ok">Todos los permisos ya están activos</string>
+    <string name="toast_battery_ok">La app ya tiene permiso sin restricciones de batería</string>
+    <string name="toast_battery_manual">Ajusta batería manualmente en Ajustes del teléfono > Apps > SpamBlocker</string>
+    <string name="dialog_role_title">Rol necesario</string>
+    <string name="dialog_role_msg">Para filtrar llamadas automáticamente, elige SpamBlocker como app predeterminada de identificador de llamadas y spam.</string>
+</resources>

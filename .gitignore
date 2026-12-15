@@ -1,0 +1,22 @@
+# Build outputs
+.gradle/
+build/
+app/build/
+out/
+
+# Local environment & signing
+local.properties
+*.keystore
+*.jks
+keystore.properties
+
+# Binaries & personal backups
+*.apk
+*.aab
+*.idsig
+backup/
+
+# IDE metadata
+.idea/
+*.iml
+.DS_Store

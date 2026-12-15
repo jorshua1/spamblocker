@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="md_theme_primary">#89D6BA</color>
+    <color name="md_theme_onPrimary">#00382A</color>
+    <color name="md_theme_primaryContainer">#00513E</color>
+    <color name="md_theme_onPrimaryContainer">#A5F2D6</color>
+    <color name="md_theme_secondary">#B2CCC2</color>
+    <color name="md_theme_onSecondary">#1D352D</color>
+    <color name="md_theme_secondaryContainer">#344C43</color>
+    <color name="md_theme_onSecondaryContainer">#CDE8DD</color>
+    <color name="md_theme_background">#0F1512</color>
+    <color name="md_theme_surface">#0F1512</color>
+    <color name="md_theme_surfaceVariant">#404944</color>
+    <color name="md_theme_onSurface">#DFE4E0</color>
+    <color name="md_theme_onSurfaceVariant">#BFC9C3</color>
+    <color name="md_theme_error">#FFB4AB</color>
+    <color name="md_theme_onError">#690005</color>
+    <color name="md_theme_errorContainer">#93000A</color>
+    <color name="md_theme_onErrorContainer">#FFDAD6</color>
+
+    <color name="status_ok_container">#124232</color>
+    <color name="status_ok_on_container">#C6F7E2</color>
+    <color name="status_pause_container">#4B3600</color>
+    <color name="status_pause_on_container">#FFE49E</color>
+    <color name="status_alert_container">#691212</color>
+    <color name="status_alert_on_container">#FFDAD6</color>
+
+    <color name="chip_blocked_bg">#4D1A1A</color>
+    <color name="chip_blocked_text">#FFD2CC</color>
+    <color name="chip_allowed_bg">#123E2E</color>
+    <color name="chip_allowed_text">#B9F0D8</color>
+</resources>
